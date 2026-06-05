@@ -1,0 +1,531 @@
+feedback_id,text,date,source
+FB0141,Exactly what I needed for managing client projects. Excellent value.,2026-05-29,app_store
+FB0399,Highly recommend. The pricing is fair and the product keeps getting better.,2026-04-18,nps_survey
+FB0007,Great app overall. The mobile sync is seamless.,2026-01-27,app_store
+FB0335,Support hours don't cover my timezone. Business in Asia can't get help.,2026-03-23,support_ticket
+FB0323,Ticket escalated 4 times and still unresolved after two weeks. Extremely frustrated.,2026-04-19,support_ticket
+FB0083,Data sync is broken. Lost two hours of work yesterday.,2026-04-24,app_store
+FB0226,The issue was a known bug. At least they acknowledged it and gave a timeline.,2026-05-12,support_ticket
+FB0497,Would recommend to some people. Not the right fit for everyone.,2026-01-25,nps_survey
+FB0524,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-02-28,nps_survey
+FB0102,Five stars. Customer support answered my question in under an hour.,2026-02-11,app_store
+FB0011,Data sync is broken. Lost two hours of work yesterday.,2026-01-26,app_store
+FB0530,We had a major outage during a product launch. Cost us a client. Score is 1.,2025-12-07,nps_survey
+FB0078,Billing page is confusing. Was charged twice this month.,2026-01-03,app_store
+FB0300,Copy-pasted response doesn't address my specific issue at all.,2026-01-27,support_ticket
+FB0319,"Asked for a refund, been ignored for 10 days. Considering a chargeback.",2026-01-29,support_ticket
+FB0470,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-04-01,nps_survey
+FB0003,Billing page is confusing. Was charged twice this month.,2026-05-21,app_store
+FB0159,Works fine most of the time. Had one crash last week.,2026-04-28,app_store
+FB0258,"Asked for a refund, been ignored for 10 days. Considering a chargeback.",2026-04-28,support_ticket
+FB0512,I would absolutely recommend this to anyone managing a distributed team. It's transformed our workflow.,2026-04-30,nps_survey
+FB0519,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-03-01,nps_survey
+FB0447,The annual price increase without new features is frustrating. Feels like we're being taken for granted.,2025-12-24,nps_survey
+FB0105,The search function returns irrelevant results half the time.,2026-05-12,app_store
+FB0149,Way too slow on older iPhones. Unacceptable for a paid app.,2025-12-07,app_store
+FB0336,Standard support experience. Nothing exceptional either way.,2026-05-03,support_ticket
+FB0505,I've recommended it to three other teams at my company. They all love it too.,2026-03-06,nps_survey
+FB0181,Five stars. Customer support answered my question in under an hour.,2026-04-21,app_store
+FB0091,Best project management tool I've used. Notifications work perfectly.,2026-03-23,app_store
+FB0196,Terrible UX after the redesign. Can't find basic features anymore.,2026-04-01,app_store
+FB0228,Issue was resolved but communication could be clearer.,2026-03-22,support_ticket
+FB0074,Reports take forever to generate. Used to be instant.,2026-02-05,app_store
+FB0056,Integration with Slack works flawlessly. Highly recommended.,2026-04-18,app_store
+FB0507,The analytics features alone are worth the subscription. Deep insights into team productivity.,2025-12-18,nps_survey
+FB0347,"Asked for a refund, been ignored for 10 days. Considering a chargeback.",2026-03-24,support_ticket
+FB0031,The dark mode is beautiful. My eyes thank you.,2026-02-25,app_store
+FB0076,Integration with Slack works flawlessly. Highly recommended.,2026-02-19,app_store
+FB0341,Problem solved on first contact. Couldn't ask for better support.,2026-05-22,support_ticket
+FB0071,Billing page is confusing. Was charged twice this month.,2026-05-18,app_store
+FB0010,Collaboration features are excellent. My remote team loves it.,2026-01-28,app_store
+FB0223,The issue was a known bug. At least they acknowledged it and gave a timeline.,2025-12-04,support_ticket
+FB0185,Integration with Slack works flawlessly. Highly recommended.,2026-01-14,app_store
+FB0457,Would recommend. The API is solid and let us build custom integrations easily.,2025-12-01,nps_survey
+FB0290,Support hours don't cover my timezone. Business in Asia can't get help.,2025-12-30,support_ticket
+FB0205,Told my issue was 'not a bug' but it clearly is. Every user on my team has the same problem.,2026-01-12,support_ticket
+FB0523,The annual price increase without new features is frustrating. Feels like we're being taken for granted.,2026-01-27,nps_survey
+FB0511,Not worth the premium price. Missing critical features that competitors offer for less.,2026-04-22,nps_survey
+FB0239,"Asked for a refund, been ignored for 10 days. Considering a chargeback.",2026-03-08,support_ticket
+FB0302,Support hours don't cover my timezone. Business in Asia can't get help.,2026-03-24,support_ticket
+FB0133,Data sync is broken. Lost two hours of work yesterday.,2026-01-09,app_store
+FB0080,It's fine. Not as polished as competitors but functional.,2026-03-28,app_store
+FB0526,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2026-02-10,nps_survey
+FB0168,Love the new update! The dashboard loads so much faster now.,2026-05-31,app_store
+FB0477,Would recommend to some people. Not the right fit for everyone.,2026-02-16,nps_survey
+FB0090,Good enough for personal use. Might not scale for larger teams.,2026-02-11,app_store
+FB0366,I would not recommend right now. Too many bugs and the pricing went up 40% with fewer features.,2026-03-30,nps_survey
+FB0269,Agent admitted they don't know how the feature works. That's not reassuring.,2026-04-17,support_ticket
+FB0448,Depends on your use case. Works well for us but I can see limitations for others.,2026-05-14,nps_survey
+FB0186,Data sync is broken. Lost two hours of work yesterday.,2026-04-25,app_store
+FB0472,We had a major outage during a product launch. Cost us a client. Score is 1.,2026-05-01,nps_survey
+FB0358,Closed my ticket without resolving it. Had to reopen and start over.,2026-04-20,support_ticket
+FB0219,Told my issue was 'not a bug' but it clearly is. Every user on my team has the same problem.,2026-04-16,support_ticket
+FB0517,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2025-12-14,nps_survey
+FB0348,No response to critical bug report for 5 business days. This is unacceptable.,2026-01-16,support_ticket
+FB0288,Fast response and accurate solution. Renewed my subscription because of this.,2026-01-17,support_ticket
+FB0073,Collaboration features are excellent. My remote team loves it.,2026-02-19,app_store
+FB0520,"Score: 7. Good product overall, but the reporting module needs work.",2026-04-27,nps_survey
+FB0155,Terrible UX after the redesign. Can't find basic features anymore.,2026-03-13,app_store
+FB0118,Constant login issues. Have to re-authenticate multiple times a day.,2026-05-26,app_store
+FB0069,"Solid performance, no crashes in 3 months of daily use.",2025-12-11,app_store
+FB0298,Got a response within 24 hours. Problem took another day to fully resolve.,2026-03-17,support_ticket
+FB0064,"Standard features, nothing innovative. Works as expected.",2025-12-18,app_store
+FB0403,The analytics features alone are worth the subscription. Deep insights into team productivity.,2026-02-14,nps_survey
+FB0210,"Waited 3 days for a response. By the time they replied, I had to cancel my project.",2026-02-18,support_ticket
+FB0077,Way too slow on older iPhones. Unacceptable for a paid app.,2026-02-06,app_store
+FB0183,The dark mode is beautiful. My eyes thank you.,2026-05-20,app_store
+FB0034,Great app overall. The mobile sync is seamless.,2026-04-17,app_store
+FB0079,The search is incredibly fast. Finds anything instantly.,2026-05-15,app_store
+FB0085,Terrible UX after the redesign. Can't find basic features anymore.,2026-01-24,app_store
+FB0001,Great app overall. The mobile sync is seamless.,2026-04-18,app_store
+FB0012,Decent app. Does what it says but nothing special.,2025-12-19,app_store
+FB0502,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2025-12-25,nps_survey
+FB0023,Exactly what I needed for managing client projects. Excellent value.,2026-04-01,app_store
+FB0272,No response to critical bug report for 5 business days. This is unacceptable.,2026-04-30,support_ticket
+FB0235,Problem solved on first contact. Couldn't ask for better support.,2025-12-23,support_ticket
+FB0501,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2026-03-17,nps_survey
+FB0474,Switched from Monday.com. This is far superior for our engineering workflows.,2026-01-26,nps_survey
+FB0368,We had a major outage during a product launch. Cost us a client. Score is 1.,2026-01-10,nps_survey
+FB0193,Really impressed by the export functionality. Saves me hours every week.,2026-03-30,app_store
+FB0019,Onboarding flow is super intuitive. Got started without any help.,2026-01-24,app_store
+FB0421,Excellent product. Support is fast and the team actually listens to feature requests.,2025-12-17,nps_survey
+FB0407,It's fine. My team isn't complaining but they're not excited either.,2026-04-22,nps_survey
+FB0016,Good enough for personal use. Might not scale for larger teams.,2025-12-19,app_store
+FB0238,Copy-pasted response doesn't address my specific issue at all.,2026-05-06,support_ticket
+FB0040,OK for basic use. Missing some advanced features I need.,2025-12-13,app_store
+FB0485,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2026-05-05,nps_survey
+FB0047,The update broke the calendar view. Now it shows wrong dates.,2026-03-08,app_store
+FB0094,Data sync is broken. Lost two hours of work yesterday.,2026-05-17,app_store
+FB0317,Support was adequate. Three follow-up emails but got there in the end.,2026-05-29,support_ticket
+FB0173,Billing page is confusing. Was charged twice this month.,2025-12-18,app_store
+FB0435,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2026-05-17,nps_survey
+FB0463,I would absolutely recommend this to anyone managing a distributed team. It's transformed our workflow.,2026-03-02,nps_survey
+FB0342,Satisfactory support. Would like faster replies in the future.,2026-04-30,support_ticket
+FB0432,Excellent product. Support is fast and the team actually listens to feature requests.,2026-05-28,nps_survey
+FB0132,The new kanban board is a game changer for my workflow.,2026-03-15,app_store
+FB0339,Copy-pasted response doesn't address my specific issue at all.,2026-02-03,support_ticket
+FB0515,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2026-03-16,nps_survey
+FB0138,The design is modern but some flows feel unintuitive.,2026-05-21,app_store
+FB0527,"Score: 7. Good value for smaller teams, pricing gets steep as you scale.",2026-01-27,nps_survey
+FB0418,I would not recommend right now. Too many bugs and the pricing went up 40% with fewer features.,2026-05-08,nps_survey
+FB0518,Decent. The integrations are good but the native features are mediocre.,2026-05-03,nps_survey
+FB0070,"Standard features, nothing innovative. Works as expected.",2025-12-21,app_store
+FB0371,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-05-13,nps_survey
+FB0313,Closed my ticket without resolving it. Had to reopen and start over.,2026-03-26,support_ticket
+FB0370,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2026-04-30,nps_survey
+FB0376,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-01-30,nps_survey
+FB0174,Good enough for personal use. Might not scale for larger teams.,2026-05-09,app_store
+FB0332,The team went above and beyond to migrate my data. Truly exceptional.,2026-05-29,support_ticket
+FB0411,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-03-27,nps_survey
+FB0372,It's fine. My team isn't complaining but they're not excited either.,2026-05-26,nps_survey
+FB0125,It's fine. Not as polished as competitors but functional.,2026-03-04,app_store
+FB0156,The search function returns irrelevant results half the time.,2026-04-17,app_store
+FB0440,Depends on your use case. Works well for us but I can see limitations for others.,2026-03-24,nps_survey
+FB0363,Middle of the road. Strong core feature set but rough edges on advanced features.,2026-05-13,nps_survey
+FB0150,The search is incredibly fast. Finds anything instantly.,2026-01-19,app_store
+FB0369,"Score: 7. Good product overall, but the reporting module needs work.",2026-03-24,nps_survey
+FB0087,Best project management tool I've used. Notifications work perfectly.,2026-02-28,app_store
+FB0312,The agent didn't understand my question and kept sending irrelevant articles.,2025-12-01,support_ticket
+FB0349,Copy-pasted response doesn't address my specific issue at all.,2026-03-22,support_ticket
+FB0285,Your support team resolved my billing issue within 30 minutes. Amazing service!,2026-04-26,support_ticket
+FB0465,"Product has improved significantly in the past 6 months. Clear roadmap, responsive team.",2025-12-05,nps_survey
+FB0361,The annual price increase without new features is frustrating. Feels like we're being taken for granted.,2026-04-29,nps_survey
+FB0509,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-03-21,nps_survey
+FB0415,"If you're managing client work, this is the tool. Nothing else comes close at this price point.",2026-05-13,nps_survey
+FB0020,Collaboration features are excellent. My remote team loves it.,2026-01-03,app_store
+FB0357,No response to critical bug report for 5 business days. This is unacceptable.,2026-05-19,support_ticket
+FB0057,Decent app. Does what it says but nothing special.,2026-02-19,app_store
+FB0374,Decent. The integrations are good but the native features are mediocre.,2026-01-20,nps_survey
+FB0401,We had a major outage during a product launch. Cost us a client. Score is 1.,2026-02-08,nps_survey
+FB0356,Agent admitted they don't know how the feature works. That's not reassuring.,2026-04-06,support_ticket
+FB0454,Depends on your use case. Works well for us but I can see limitations for others.,2026-04-30,nps_survey
+FB0325,The agent didn't understand my question and kept sending irrelevant articles.,2026-02-07,support_ticket
+FB0026,OK for basic use. Missing some advanced features I need.,2026-05-18,app_store
+FB0439,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2026-03-05,nps_survey
+FB0043,Best project management tool I've used. Notifications work perfectly.,2026-03-15,app_store
+FB0354,The agent walked me through the setup step by step. Very patient and helpful.,2026-01-11,support_ticket
+FB0154,Really impressed by the export functionality. Saves me hours every week.,2026-05-14,app_store
+FB0178,"Three stars. Does the job, room for improvement.",2026-02-18,app_store
+FB0297,Response time was acceptable. Solution worked.,2025-12-31,support_ticket
+FB0127,Reports take forever to generate. Used to be instant.,2026-03-02,app_store
+FB0438,Decent. The integrations are good but the native features are mediocre.,2025-12-09,nps_survey
+FB0032,Keeps logging me out randomly. Very frustrating.,2025-12-28,app_store
+FB0114,Best project management tool I've used. Notifications work perfectly.,2026-03-24,app_store
+FB0230,"Asked for a refund, been ignored for 10 days. Considering a chargeback.",2026-02-08,support_ticket
+FB0322,Billing error not corrected after 3 separate tickets. I want a refund.,2026-03-19,support_ticket
+FB0441,Middle of the road. Strong core feature set but rough edges on advanced features.,2026-01-30,nps_survey
+FB0058,Decent app. Does what it says but nothing special.,2025-12-13,app_store
+FB0221,Fast response and accurate solution. Renewed my subscription because of this.,2025-12-18,support_ticket
+FB0025,Average experience. Support was helpful when I had an issue.,2025-12-25,app_store
+FB0018,Notifications stopped working after the latest update. Please fix.,2026-05-21,app_store
+FB0204,Agent admitted they don't know how the feature works. That's not reassuring.,2026-02-04,support_ticket
+FB0067,Reports take forever to generate. Used to be instant.,2026-04-25,app_store
+FB0450,It's a solid tool. Not the cheapest but does the job. Would recommend with caveats.,2026-02-24,nps_survey
+FB0256,Closed my ticket without resolving it. Had to reopen and start over.,2026-05-27,support_ticket
+FB0333,Closed my ticket without resolving it. Had to reopen and start over.,2026-02-08,support_ticket
+FB0177,Camera permission keeps getting reset. Bug in iOS integration.,2026-02-15,app_store
+FB0095,"Three stars. Does the job, room for improvement.",2025-12-03,app_store
+FB0489,The new UI is confusing. My whole team complained after the redesign.,2026-04-20,nps_survey
+FB0232,Support hours don't cover my timezone. Business in Asia can't get help.,2026-03-30,support_ticket
+FB0024,Keeps logging me out randomly. Very frustrating.,2026-03-15,app_store
+FB0462,It's a solid tool. Not the cheapest but does the job. Would recommend with caveats.,2026-01-03,nps_survey
+FB0279,The fix they provided broke something else. Now I have two problems.,2026-01-02,support_ticket
+FB0229,Quick resolution to my API integration problem. The documentation link was exactly what I needed.,2026-04-13,support_ticket
+FB0006,The app freezes when I have more than 20 tasks open.,2025-12-31,app_store
+FB0117,App crashes every time I try to attach a file. Completely unusable.,2025-12-29,app_store
+FB0046,The new kanban board is a game changer for my workflow.,2025-12-16,app_store
+FB0197,Works fine most of the time. Had one crash last week.,2026-05-18,app_store
+FB0311,Got a response within 24 hours. Problem took another day to fully resolve.,2025-12-20,support_ticket
+FB0017,Collaboration features are excellent. My remote team loves it.,2026-01-30,app_store
+FB0499,Best investment our team made this year. Onboarding new members takes minutes now.,2026-03-16,nps_survey
+FB0384,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2026-04-07,nps_survey
+FB0004,Good enough for personal use. Might not scale for larger teams.,2026-03-23,app_store
+FB0250,Support hours don't cover my timezone. Business in Asia can't get help.,2026-04-22,support_ticket
+FB0211,Agent was knowledgeable and fixed my SSO configuration in minutes.,2026-05-23,support_ticket
+FB0061,The update broke the calendar view. Now it shows wrong dates.,2025-12-15,app_store
+FB0111,Decent app. Does what it says but nothing special.,2025-12-01,app_store
+FB0343,Ticket resolved eventually. Took longer than I'd like but outcome was fine.,2026-05-22,support_ticket
+FB0281,Your support team resolved my billing issue within 30 minutes. Amazing service!,2026-04-21,support_ticket
+FB0030,OK for basic use. Missing some advanced features I need.,2025-12-16,app_store
+FB0212,Average response time. The agent was professional.,2026-03-12,support_ticket
+FB0445,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2026-02-09,nps_survey
+FB0027,The dark mode is beautiful. My eyes thank you.,2026-03-01,app_store
+FB0008,"Clean interface, easy to navigate. My team adopted it in a week.",2026-02-25,app_store
+FB0182,Best project management tool I've used. Notifications work perfectly.,2026-01-19,app_store
+FB0487,Neutral. We use it daily but wouldn't actively promote it.,2026-02-09,nps_survey
+FB0109,OK for basic use. Missing some advanced features I need.,2026-05-12,app_store
+FB0038,Average experience. Support was helpful when I had an issue.,2025-12-20,app_store
+FB0158,Constant login issues. Have to re-authenticate multiple times a day.,2026-02-05,app_store
+FB0503,Score: 6. Has potential. Waiting to see if the roadmap delivers before recommending.,2026-03-20,nps_survey
+FB0119,Reports take forever to generate. Used to be instant.,2026-01-08,app_store
+FB0115,"Three stars. Does the job, room for improvement.",2026-05-30,app_store
+FB0278,"Waited 3 days for a response. By the time they replied, I had to cancel my project.",2026-05-31,support_ticket
+FB0176,Quick and responsive. Does everything advertised.,2026-01-01,app_store
+FB0385,Decent. The integrations are good but the native features are mediocre.,2026-01-28,nps_survey
+FB0209,Ticket escalated 4 times and still unresolved after two weeks. Extremely frustrated.,2026-04-28,support_ticket
+FB0145,Way too slow on older iPhones. Unacceptable for a paid app.,2026-01-21,app_store
+FB0195,The search is incredibly fast. Finds anything instantly.,2026-01-24,app_store
+FB0397,"Product has improved significantly in the past 6 months. Clear roadmap, responsive team.",2026-03-17,nps_survey
+FB0409,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2025-12-04,nps_survey
+FB0299,Agent was knowledgeable and fixed my SSO configuration in minutes.,2026-05-02,support_ticket
+FB0246,The team went above and beyond to migrate my data. Truly exceptional.,2026-04-22,support_ticket
+FB0249,Billing error not corrected after 3 separate tickets. I want a refund.,2026-03-15,support_ticket
+FB0479,I would absolutely recommend this to anyone managing a distributed team. It's transformed our workflow.,2025-12-16,nps_survey
+FB0142,OK for basic use. Missing some advanced features I need.,2026-03-08,app_store
+FB0393,I've recommended it to three other teams at my company. They all love it too.,2026-03-23,nps_survey
+FB0068,Great app overall. The mobile sync is seamless.,2026-04-28,app_store
+FB0471,The annual price increase without new features is frustrating. Feels like we're being taken for granted.,2026-03-03,nps_survey
+FB0169,Billing page is confusing. Was charged twice this month.,2025-12-01,app_store
+FB0189,Notifications stopped working after the latest update. Please fix.,2026-02-12,app_store
+FB0248,Billing error not corrected after 3 separate tickets. I want a refund.,2025-12-22,support_ticket
+FB0404,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2025-12-30,nps_survey
+FB0484,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2025-12-21,nps_survey
+FB0194,Onboarding flow is super intuitive. Got started without any help.,2026-03-24,app_store
+FB0082,App crashes every time I try to attach a file. Completely unusable.,2026-03-28,app_store
+FB0110,Billing page is confusing. Was charged twice this month.,2026-02-09,app_store
+FB0529,Would recommend. The API is solid and let us build custom integrations easily.,2026-05-07,nps_survey
+FB0146,The offline mode doesn't work at all. Why advertise it then?,2026-03-28,app_store
+FB0093,Camera permission keeps getting reset. Bug in iOS integration.,2026-02-16,app_store
+FB0153,Exactly what I needed for managing client projects. Excellent value.,2026-02-10,app_store
+FB0287,Received a follow-up call to make sure everything was working. Great touch.,2026-03-23,support_ticket
+FB0423,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2026-02-16,nps_survey
+FB0262,Agent admitted they don't know how the feature works. That's not reassuring.,2026-04-20,support_ticket
+FB0383,I would not recommend right now. Too many bugs and the pricing went up 40% with fewer features.,2026-05-05,nps_survey
+FB0084,Constant login issues. Have to re-authenticate multiple times a day.,2025-12-19,app_store
+FB0104,Good enough for personal use. Might not scale for larger teams.,2026-01-22,app_store
+FB0166,The design is modern but some flows feel unintuitive.,2026-04-27,app_store
+FB0164,The design is modern but some flows feel unintuitive.,2026-05-05,app_store
+FB0200,"Standard features, nothing innovative. Works as expected.",2026-02-24,app_store
+FB0305,Agent was knowledgeable and fixed my SSO configuration in minutes.,2026-05-08,support_ticket
+FB0075,Average experience. Support was helpful when I had an issue.,2026-05-21,app_store
+FB0461,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2026-05-19,nps_survey
+FB0245,The team went above and beyond to migrate my data. Truly exceptional.,2026-05-02,support_ticket
+FB0506,Highly recommend. The pricing is fair and the product keeps getting better.,2026-05-25,nps_survey
+FB0120,Collaboration features are excellent. My remote team loves it.,2025-12-10,app_store
+FB0416,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2025-12-28,nps_survey
+FB0483,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2026-03-24,nps_survey
+FB0273,The workaround provided was clever and solved my problem completely.,2026-05-02,support_ticket
+FB0381,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2026-02-09,nps_survey
+FB0430,Neutral. We use it daily but wouldn't actively promote it.,2026-03-10,nps_survey
+FB0405,Middle of the road. Strong core feature set but rough edges on advanced features.,2025-12-20,nps_survey
+FB0495,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2025-12-30,nps_survey
+FB0266,Support was adequate. Three follow-up emails but got there in the end.,2026-01-29,support_ticket
+FB0473,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2026-03-26,nps_survey
+FB0412,Score: 6. Has potential. Waiting to see if the roadmap delivers before recommending.,2026-05-22,nps_survey
+FB0291,Ticket escalated 4 times and still unresolved after two weeks. Extremely frustrated.,2026-03-13,support_ticket
+FB0251,Response time was acceptable. Solution worked.,2026-05-26,support_ticket
+FB0389,I've recommended it to three other teams at my company. They all love it too.,2026-05-23,nps_survey
+FB0037,Five stars. Customer support answered my question in under an hour.,2026-03-29,app_store
+FB0140,Notifications stopped working after the latest update. Please fix.,2026-01-10,app_store
+FB0254,Ticket resolved eventually. Took longer than I'd like but outcome was fine.,2025-12-24,support_ticket
+FB0437,Would recommend. The API is solid and let us build custom integrations easily.,2026-03-15,nps_survey
+FB0060,Terrible UX after the redesign. Can't find basic features anymore.,2026-04-15,app_store
+FB0112,Can't export to PDF anymore. This was a critical feature for me.,2026-01-03,app_store
+FB0282,Support was adequate. Three follow-up emails but got there in the end.,2026-05-28,support_ticket
+FB0275,Response time was acceptable. Solution worked.,2026-02-14,support_ticket
+FB0263,Told my issue was 'not a bug' but it clearly is. Every user on my team has the same problem.,2026-03-01,support_ticket
+FB0452,Would recommend. The API is solid and let us build custom integrations easily.,2026-01-22,nps_survey
+FB0151,Billing page is confusing. Was charged twice this month.,2026-02-23,app_store
+FB0267,The agent walked me through the setup step by step. Very patient and helpful.,2026-01-19,support_ticket
+FB0424,Excellent product. Support is fast and the team actually listens to feature requests.,2026-03-15,nps_survey
+FB0039,Onboarding flow is super intuitive. Got started without any help.,2026-04-20,app_store
+FB0337,"Waited 3 days for a response. By the time they replied, I had to cancel my project.",2026-03-21,support_ticket
+FB0199,Collaboration features are excellent. My remote team loves it.,2026-05-19,app_store
+FB0276,Billing error not corrected after 3 separate tickets. I want a refund.,2026-03-03,support_ticket
+FB0147,Can't export to PDF anymore. This was a critical feature for me.,2026-02-17,app_store
+FB0422,Excellent product. Support is fast and the team actually listens to feature requests.,2026-03-29,nps_survey
+FB0148,Quick and responsive. Does everything advertised.,2026-01-28,app_store
+FB0478,The annual price increase without new features is frustrating. Feels like we're being taken for granted.,2026-05-14,nps_survey
+FB0306,Ticket resolved eventually. Took longer than I'd like but outcome was fine.,2026-05-06,support_ticket
+FB0124,The update broke the calendar view. Now it shows wrong dates.,2025-12-11,app_store
+FB0396,"Score: 7. Good product overall, but the reporting module needs work.",2026-02-14,nps_survey
+FB0097,Five stars. Customer support answered my question in under an hour.,2026-05-19,app_store
+FB0144,Quick and responsive. Does everything advertised.,2026-03-31,app_store
+FB0240,The issue was a known bug. At least they acknowledged it and gave a timeline.,2025-12-08,support_ticket
+FB0292,Redirected to documentation. Found the answer eventually.,2025-12-19,support_ticket
+FB0098,OK for basic use. Missing some advanced features I need.,2026-01-04,app_store
+FB0425,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-01-05,nps_survey
+FB0377,"If you're managing client work, this is the tool. Nothing else comes close at this price point.",2026-04-26,nps_survey
+FB0123,Best project management tool I've used. Notifications work perfectly.,2026-03-21,app_store
+FB0184,The dark mode is beautiful. My eyes thank you.,2026-05-23,app_store
+FB0203,Problem solved on first contact. Couldn't ask for better support.,2026-03-30,support_ticket
+FB0247,Ticket resolved eventually. Took longer than I'd like but outcome was fine.,2026-04-12,support_ticket
+FB0395,"Product has improved significantly in the past 6 months. Clear roadmap, responsive team.",2026-01-03,nps_survey
+FB0326,The agent didn't understand my question and kept sending irrelevant articles.,2025-12-19,support_ticket
+FB0378,Score: 6. Has potential. Waiting to see if the roadmap delivers before recommending.,2026-04-27,nps_survey
+FB0321,Copy-pasted response doesn't address my specific issue at all.,2026-05-19,support_ticket
+FB0426,I would absolutely recommend this to anyone managing a distributed team. It's transformed our workflow.,2025-12-10,nps_survey
+FB0303,No response to critical bug report for 5 business days. This is unacceptable.,2026-04-30,support_ticket
+FB0126,Reports take forever to generate. Used to be instant.,2025-12-11,app_store
+FB0324,Response time was acceptable. Solution worked.,2026-05-15,support_ticket
+FB0224,Closed my ticket without resolving it. Had to reopen and start over.,2026-04-05,support_ticket
+FB0449,"Score: 7. Good value for smaller teams, pricing gets steep as you scale.",2025-12-06,nps_survey
+FB0220,Support chat was available immediately. Issue fixed in 10 minutes.,2026-05-19,support_ticket
+FB0130,Constant login issues. Have to re-authenticate multiple times a day.,2026-03-01,app_store
+FB0451,Best investment our team made this year. Onboarding new members takes minutes now.,2026-01-02,nps_survey
+FB0308,Response time was acceptable. Solution worked.,2026-02-06,support_ticket
+FB0353,Fast response and accurate solution. Renewed my subscription because of this.,2026-05-21,support_ticket
+FB0406,Not worth the premium price. Missing critical features that competitors offer for less.,2026-01-27,nps_survey
+FB0488,The new UI is confusing. My whole team complained after the redesign.,2026-05-12,nps_survey
+FB0382,It's a solid tool. Not the cheapest but does the job. Would recommend with caveats.,2026-04-24,nps_survey
+FB0504,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2026-05-20,nps_survey
+FB0295,The agent didn't understand my question and kept sending irrelevant articles.,2026-04-24,support_ticket
+FB0394,I would absolutely recommend this to anyone managing a distributed team. It's transformed our workflow.,2026-04-28,nps_survey
+FB0365,I've recommended it to three other teams at my company. They all love it too.,2026-05-20,nps_survey
+FB0113,The search is incredibly fast. Finds anything instantly.,2026-02-06,app_store
+FB0180,Billing page is confusing. Was charged twice this month.,2026-05-28,app_store
+FB0330,Received a follow-up call to make sure everything was working. Great touch.,2026-01-01,support_ticket
+FB0486,Highly recommend. The pricing is fair and the product keeps getting better.,2025-12-17,nps_survey
+FB0355,Fast response and accurate solution. Renewed my subscription because of this.,2026-03-16,support_ticket
+FB0315,Support was adequate. Three follow-up emails but got there in the end.,2025-12-09,support_ticket
+FB0152,Notifications stopped working after the latest update. Please fix.,2025-12-18,app_store
+FB0387,Depends on your use case. Works well for us but I can see limitations for others.,2026-05-12,nps_survey
+FB0234,No response to critical bug report for 5 business days. This is unacceptable.,2026-02-21,support_ticket
+FB0481,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2026-05-25,nps_survey
+FB0334,The workaround provided was clever and solved my problem completely.,2026-04-18,support_ticket
+FB0165,Terrible UX after the redesign. Can't find basic features anymore.,2025-12-30,app_store
+FB0318,Support hours don't cover my timezone. Business in Asia can't get help.,2025-12-19,support_ticket
+FB0137,Best project management tool I've used. Notifications work perfectly.,2026-02-24,app_store
+FB0198,"Clean interface, easy to navigate. My team adopted it in a week.",2026-02-11,app_store
+FB0259,Told my issue was 'not a bug' but it clearly is. Every user on my team has the same problem.,2026-04-01,support_ticket
+FB0233,Support chat was available immediately. Issue fixed in 10 minutes.,2026-05-01,support_ticket
+FB0116,Billing page is confusing. Was charged twice this month.,2026-04-23,app_store
+FB0121,The offline mode doesn't work at all. Why advertise it then?,2026-03-05,app_store
+FB0375,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2026-04-03,nps_survey
+FB0225,Standard support experience. Nothing exceptional either way.,2026-03-21,support_ticket
+FB0433,Switched from Monday.com. This is far superior for our engineering workflows.,2026-03-18,nps_survey
+FB0362,Highly recommend. The pricing is fair and the product keeps getting better.,2026-01-29,nps_survey
+FB0128,Great app overall. The mobile sync is seamless.,2026-05-24,app_store
+FB0521,Switched from Monday.com. This is far superior for our engineering workflows.,2026-01-24,nps_survey
+FB0286,The team went above and beyond to migrate my data. Truly exceptional.,2026-03-31,support_ticket
+FB0466,Highly recommend. The pricing is fair and the product keeps getting better.,2026-02-06,nps_survey
+FB0442,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2025-12-26,nps_survey
+FB0108,Notifications stopped working after the latest update. Please fix.,2025-12-14,app_store
+FB0398,Highly recommend. The pricing is fair and the product keeps getting better.,2026-01-21,nps_survey
+FB0350,Received a follow-up call to make sure everything was working. Great touch.,2025-12-24,support_ticket
+FB0134,Reports take forever to generate. Used to be instant.,2026-01-30,app_store
+FB0391,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2026-05-10,nps_survey
+FB0045,Average experience. Support was helpful when I had an issue.,2026-03-13,app_store
+FB0496,Excellent product. Support is fast and the team actually listens to feature requests.,2026-05-16,nps_survey
+FB0066,Billing page is confusing. Was charged twice this month.,2025-12-31,app_store
+FB0284,Redirected to documentation. Found the answer eventually.,2025-12-27,support_ticket
+FB0086,Collaboration features are excellent. My remote team loves it.,2026-02-06,app_store
+FB0243,Problem solved on first contact. Couldn't ask for better support.,2026-03-01,support_ticket
+FB0187,It's fine. Not as polished as competitors but functional.,2026-03-14,app_store
+FB0413,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2026-05-22,nps_survey
+FB0160,It's fine. Not as polished as competitors but functional.,2025-12-10,app_store
+FB0013,Camera permission keeps getting reset. Bug in iOS integration.,2026-05-11,app_store
+FB0036,The dark mode is beautiful. My eyes thank you.,2026-01-16,app_store
+FB0029,Onboarding flow is super intuitive. Got started without any help.,2025-12-14,app_store
+FB0171,The search function returns irrelevant results half the time.,2026-05-21,app_store
+FB0143,Quick and responsive. Does everything advertised.,2025-12-10,app_store
+FB0429,The mobile app is so bad it makes the whole product feel half-finished. Can't recommend.,2026-04-17,nps_survey
+FB0427,I've recommended it to three other teams at my company. They all love it too.,2026-04-06,nps_survey
+FB0222,Got a response within 24 hours. Problem took another day to fully resolve.,2026-05-15,support_ticket
+FB0096,The search function returns irrelevant results half the time.,2026-04-21,app_store
+FB0052,The search function returns irrelevant results half the time.,2026-04-04,app_store
+FB0241,Support hours don't cover my timezone. Business in Asia can't get help.,2026-02-22,support_ticket
+FB0400,"Product has improved significantly in the past 6 months. Clear roadmap, responsive team.",2026-04-15,nps_survey
+FB0352,Closed my ticket without resolving it. Had to reopen and start over.,2026-02-24,support_ticket
+FB0408,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2025-12-24,nps_survey
+FB0179,The design is modern but some flows feel unintuitive.,2026-02-22,app_store
+FB0042,"Clean interface, easy to navigate. My team adopted it in a week.",2026-01-30,app_store
+FB0469,Switched from Monday.com. This is far superior for our engineering workflows.,2025-12-30,nps_survey
+FB0417,The mobile app is so bad it makes the whole product feel half-finished. Can't recommend.,2026-03-31,nps_survey
+FB0207,Agent admitted they don't know how the feature works. That's not reassuring.,2025-12-30,support_ticket
+FB0283,The agent didn't understand my question and kept sending irrelevant articles.,2026-05-13,support_ticket
+FB0359,"Waited 3 days for a response. By the time they replied, I had to cancel my project.",2026-03-27,support_ticket
+FB0255,No response to critical bug report for 5 business days. This is unacceptable.,2026-01-26,support_ticket
+FB0443,Score: 6. Has potential. Waiting to see if the roadmap delivers before recommending.,2026-04-19,nps_survey
+FB0005,Reports take forever to generate. Used to be instant.,2026-04-12,app_store
+FB0257,Billing error not corrected after 3 separate tickets. I want a refund.,2026-02-17,support_ticket
+FB0482,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2026-04-05,nps_survey
+FB0101,"Three stars. Does the job, room for improvement.",2026-01-09,app_store
+FB0227,Support hours don't cover my timezone. Business in Asia can't get help.,2026-05-31,support_ticket
+FB0458,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-01-07,nps_survey
+FB0214,Satisfactory support. Would like faster replies in the future.,2026-05-26,support_ticket
+FB0453,"Score: 7. Good product overall, but the reporting module needs work.",2026-04-21,nps_survey
+FB0172,Great app overall. The mobile sync is seamless.,2026-03-04,app_store
+FB0099,Notifications stopped working after the latest update. Please fix.,2025-12-30,app_store
+FB0293,Copy-pasted response doesn't address my specific issue at all.,2026-05-11,support_ticket
+FB0216,Agent admitted they don't know how the feature works. That's not reassuring.,2026-02-16,support_ticket
+FB0062,Collaboration features are excellent. My remote team loves it.,2025-12-21,app_store
+FB0048,App crashes every time I try to attach a file. Completely unusable.,2026-03-10,app_store
+FB0033,Great app overall. The mobile sync is seamless.,2026-01-19,app_store
+FB0268,Told my issue was 'not a bug' but it clearly is. Every user on my team has the same problem.,2025-12-31,support_ticket
+FB0328,No response to critical bug report for 5 business days. This is unacceptable.,2026-05-02,support_ticket
+FB0201,Received a follow-up call to make sure everything was working. Great touch.,2026-05-21,support_ticket
+FB0480,The annual price increase without new features is frustrating. Feels like we're being taken for granted.,2026-03-13,nps_survey
+FB0028,Billing page is confusing. Was charged twice this month.,2026-03-16,app_store
+FB0419,We had a major outage during a product launch. Cost us a client. Score is 1.,2026-02-22,nps_survey
+FB0231,Copy-pasted response doesn't address my specific issue at all.,2026-04-17,support_ticket
+FB0261,Told my issue was 'not a bug' but it clearly is. Every user on my team has the same problem.,2026-03-19,support_ticket
+FB0379,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-05-29,nps_survey
+FB0289,"Waited 3 days for a response. By the time they replied, I had to cancel my project.",2026-02-03,support_ticket
+FB0163,Integration with Slack works flawlessly. Highly recommended.,2026-02-19,app_store
+FB0392,Excellent product. Support is fast and the team actually listens to feature requests.,2025-12-11,nps_survey
+FB0456,"Product has improved significantly in the past 6 months. Clear roadmap, responsive team.",2026-01-07,nps_survey
+FB0139,The offline mode doesn't work at all. Why advertise it then?,2026-02-02,app_store
+FB0063,Works fine most of the time. Had one crash last week.,2025-12-18,app_store
+FB0136,The design is modern but some flows feel unintuitive.,2025-12-07,app_store
+FB0129,Great app overall. The mobile sync is seamless.,2026-05-20,app_store
+FB0514,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2026-05-21,nps_survey
+FB0009,Love the new update! The dashboard loads so much faster now.,2026-04-30,app_store
+FB0327,Ticket resolved eventually. Took longer than I'd like but outcome was fine.,2026-01-12,support_ticket
+FB0500,"Product has improved significantly in the past 6 months. Clear roadmap, responsive team.",2026-03-27,nps_survey
+FB0065,The search function returns irrelevant results half the time.,2026-01-30,app_store
+FB0301,Got a response within 24 hours. Problem took another day to fully resolve.,2026-03-08,support_ticket
+FB0015,OK for basic use. Missing some advanced features I need.,2025-12-09,app_store
+FB0157,Really impressed by the export functionality. Saves me hours every week.,2025-12-08,app_store
+FB0041,"Three stars. Does the job, room for improvement.",2025-12-04,app_store
+FB0380,I've recommended it to three other teams at my company. They all love it too.,2025-12-06,nps_survey
+FB0494,It's fine. My team isn't complaining but they're not excited either.,2025-12-26,nps_survey
+FB0434,"Score: 7. Good value for smaller teams, pricing gets steep as you scale.",2026-01-09,nps_survey
+FB0217,Agent was knowledgeable and fixed my SSO configuration in minutes.,2025-12-31,support_ticket
+FB0410,I've recommended it to three other teams at my company. They all love it too.,2026-04-17,nps_survey
+FB0280,No response to critical bug report for 5 business days. This is unacceptable.,2025-12-12,support_ticket
+FB0468,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2026-03-18,nps_survey
+FB0493,We had a major outage during a product launch. Cost us a client. Score is 1.,2026-05-04,nps_survey
+FB0338,Agent admitted they don't know how the feature works. That's not reassuring.,2026-02-21,support_ticket
+FB0237,Billing error not corrected after 3 separate tickets. I want a refund.,2026-03-29,support_ticket
+FB0208,The agent didn't understand my question and kept sending irrelevant articles.,2026-02-18,support_ticket
+FB0213,Problem solved on first contact. Couldn't ask for better support.,2025-12-20,support_ticket
+FB0296,The team went above and beyond to migrate my data. Truly exceptional.,2025-12-22,support_ticket
+FB0491,The new UI is confusing. My whole team complained after the redesign.,2026-04-15,nps_survey
+FB0252,Redirected to documentation. Found the answer eventually.,2026-05-15,support_ticket
+FB0522,Highly recommend. The pricing is fair and the product keeps getting better.,2026-05-18,nps_survey
+FB0513,Would recommend to some people. Not the right fit for everyone.,2026-04-23,nps_survey
+FB0304,Average response time. The agent was professional.,2026-02-17,support_ticket
+FB0351,Redirected to documentation. Found the answer eventually.,2026-02-28,support_ticket
+FB0270,Quick resolution to my API integration problem. The documentation link was exactly what I needed.,2026-01-19,support_ticket
+FB0202,Standard support experience. Nothing exceptional either way.,2026-04-24,support_ticket
+FB0162,The design is modern but some flows feel unintuitive.,2026-02-27,app_store
+FB0044,The app freezes when I have more than 20 tasks open.,2026-04-03,app_store
+FB0218,Copy-pasted response doesn't address my specific issue at all.,2025-12-11,support_ticket
+FB0402,Not worth the premium price. Missing critical features that competitors offer for less.,2026-02-04,nps_survey
+FB0191,Exactly what I needed for managing client projects. Excellent value.,2026-04-28,app_store
+FB0310,Billing error not corrected after 3 separate tickets. I want a refund.,2026-01-14,support_ticket
+FB0260,The fix they provided broke something else. Now I have two problems.,2026-04-15,support_ticket
+FB0106,The offline mode doesn't work at all. Why advertise it then?,2026-02-06,app_store
+FB0054,Notifications stopped working after the latest update. Please fix.,2026-01-25,app_store
+FB0390,Not worth the premium price. Missing critical features that competitors offer for less.,2026-05-10,nps_survey
+FB0002,Average experience. Support was helpful when I had an issue.,2026-02-18,app_store
+FB0498,It's fine. My team isn't complaining but they're not excited either.,2026-03-26,nps_survey
+FB0360,The agent walked me through the setup step by step. Very patient and helpful.,2026-02-19,support_ticket
+FB0050,Notifications stopped working after the latest update. Please fix.,2026-03-19,app_store
+FB0420,Would recommend. The API is solid and let us build custom integrations easily.,2026-01-26,nps_survey
+FB0081,Can't export to PDF anymore. This was a critical feature for me.,2025-12-19,app_store
+FB0206,Copy-pasted response doesn't address my specific issue at all.,2026-05-05,support_ticket
+FB0035,Acceptable performance. Occasional lag during peak hours.,2026-01-05,app_store
+FB0431,The analytics features alone are worth the subscription. Deep insights into team productivity.,2026-03-05,nps_survey
+FB0264,Agent admitted they don't know how the feature works. That's not reassuring.,2026-03-27,support_ticket
+FB0428,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2025-12-25,nps_survey
+FB0455,Depends on your use case. Works well for us but I can see limitations for others.,2026-01-29,nps_survey
+FB0508,10/10. We switched from Asana and haven't looked back. The automation features save us 5 hours a week.,2025-12-22,nps_survey
+FB0367,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-05-23,nps_survey
+FB0092,The offline mode doesn't work at all. Why advertise it then?,2026-04-19,app_store
+FB0340,Your support team resolved my billing issue within 30 minutes. Amazing service!,2025-12-24,support_ticket
+FB0510,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-03-06,nps_survey
+FB0053,The update broke the calendar view. Now it shows wrong dates.,2026-01-18,app_store
+FB0346,Support hours don't cover my timezone. Business in Asia can't get help.,2026-04-12,support_ticket
+FB0265,The team went above and beyond to migrate my data. Truly exceptional.,2026-02-17,support_ticket
+FB0242,The agent didn't understand my question and kept sending irrelevant articles.,2026-04-04,support_ticket
+FB0014,App crashes every time I try to attach a file. Completely unusable.,2026-01-28,app_store
+FB0316,Billing error not corrected after 3 separate tickets. I want a refund.,2026-02-12,support_ticket
+FB0089,Reports take forever to generate. Used to be instant.,2026-02-01,app_store
+FB0388,Best investment our team made this year. Onboarding new members takes minutes now.,2026-05-08,nps_survey
+FB0274,The team went above and beyond to migrate my data. Truly exceptional.,2025-12-26,support_ticket
+FB0167,Great app overall. The mobile sync is seamless.,2026-02-04,app_store
+FB0329,Satisfactory support. Would like faster replies in the future.,2026-02-12,support_ticket
+FB0525,Would recommend to some people. Not the right fit for everyone.,2026-03-05,nps_survey
+FB0135,Works fine most of the time. Had one crash last week.,2026-01-15,app_store
+FB0307,Standard support experience. Nothing exceptional either way.,2026-01-23,support_ticket
+FB0516,Score: 6. Has potential. Waiting to see if the roadmap delivers before recommending.,2026-05-20,nps_survey
+FB0320,Support was adequate. Three follow-up emails but got there in the end.,2026-05-10,support_ticket
+FB0244,No response to critical bug report for 5 business days. This is unacceptable.,2026-02-26,support_ticket
+FB0055,Love the new update! The dashboard loads so much faster now.,2026-04-28,app_store
+FB0364,Decent. The integrations are good but the native features are mediocre.,2026-03-28,nps_survey
+FB0051,Camera permission keeps getting reset. Bug in iOS integration.,2026-04-22,app_store
+FB0490,Score: 2. The product direction seems to be moving away from power users toward enterprise bloat.,2026-03-08,nps_survey
+FB0175,Good enough for personal use. Might not scale for larger teams.,2026-05-19,app_store
+FB0446,Best investment our team made this year. Onboarding new members takes minutes now.,2026-01-01,nps_survey
+FB0190,Average experience. Support was helpful when I had an issue.,2026-03-21,app_store
+FB0528,Would tell people to look at alternatives. Support is too slow for a business-critical tool.,2026-04-23,nps_survey
+FB0464,Depends on your use case. Works well for us but I can see limitations for others.,2026-04-30,nps_survey
+FB0188,Collaboration features are excellent. My remote team loves it.,2025-12-01,app_store
+FB0476,We've used this for two years. Reliability has been outstanding. 9 out of 10.,2026-05-18,nps_survey
+FB0170,"Three stars. Does the job, room for improvement.",2026-04-17,app_store
+FB0059,"Solid performance, no crashes in 3 months of daily use.",2026-04-02,app_store
+FB0475,The new UI is confusing. My whole team complained after the redesign.,2025-12-12,nps_survey
+FB0049,Notifications stopped working after the latest update. Please fix.,2026-03-27,app_store
+FB0345,Ticket resolved eventually. Took longer than I'd like but outcome was fine.,2026-01-14,support_ticket
+FB0236,Support was adequate. Three follow-up emails but got there in the end.,2026-03-26,support_ticket
+FB0253,Received a follow-up call to make sure everything was working. Great touch.,2026-03-25,support_ticket
+FB0022,Onboarding flow is super intuitive. Got started without any help.,2026-02-01,app_store
+FB0314,Agent was knowledgeable and fixed my SSO configuration in minutes.,2026-03-31,support_ticket
+FB0460,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-01-14,nps_survey
+FB0161,Constant login issues. Have to re-authenticate multiple times a day.,2026-05-02,app_store
+FB0277,The agent didn't understand my question and kept sending irrelevant articles.,2026-02-16,support_ticket
+FB0444,Score: 6. Has potential. Waiting to see if the roadmap delivers before recommending.,2025-12-16,nps_survey
+FB0192,"Standard features, nothing innovative. Works as expected.",2026-05-17,app_store
+FB0386,Would recommend. The API is solid and let us build custom integrations easily.,2026-03-01,nps_survey
+FB0294,Your support team resolved my billing issue within 30 minutes. Amazing service!,2026-01-08,support_ticket
+FB0414,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-04-29,nps_survey
+FB0492,Decent. The integrations are good but the native features are mediocre.,2026-03-27,nps_survey
+FB0344,No response to critical bug report for 5 business days. This is unacceptable.,2026-04-27,support_ticket
+FB0309,The agent walked me through the setup step by step. Very patient and helpful.,2026-01-10,support_ticket
+FB0131,Keeps logging me out randomly. Very frustrating.,2026-04-23,app_store
+FB0100,The new kanban board is a game changer for my workflow.,2025-12-28,app_store
+FB0373,We're actively evaluating alternatives. The recent data loss incident destroyed my trust.,2026-03-27,nps_survey
+FB0088,Reports take forever to generate. Used to be instant.,2025-12-18,app_store
+FB0459,Neutral. We use it daily but wouldn't actively promote it.,2026-04-18,nps_survey
+FB0331,Redirected to documentation. Found the answer eventually.,2026-05-26,support_ticket
+FB0215,Response time was acceptable. Solution worked.,2025-12-27,support_ticket
+FB0467,I would not recommend right now. Too many bugs and the pricing went up 40% with fewer features.,2026-01-02,nps_survey
+FB0122,Data sync is broken. Lost two hours of work yesterday.,2026-04-21,app_store
+FB0021,"Standard features, nothing innovative. Works as expected.",2026-04-27,app_store
+FB0072,"Standard features, nothing innovative. Works as expected.",2026-04-24,app_store
+FB0107,Terrible UX after the redesign. Can't find basic features anymore.,2026-04-05,app_store
+FB0271,Billing error not corrected after 3 separate tickets. I want a refund.,2026-04-03,support_ticket
+FB0436,Switched to a competitor last month. The performance degradation over the past quarter was the last straw.,2026-04-05,nps_survey
+FB0103,"Solid performance, no crashes in 3 months of daily use.",2026-01-23,app_store
